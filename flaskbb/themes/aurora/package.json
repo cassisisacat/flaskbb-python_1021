@@ -32,7 +32,7 @@
     "@popperjs/core": "^2.11.8",
     "@textcomplete/core": "^0.1.13",
     "@textcomplete/textarea": "^0.1.13",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "core-js": "^3.50.0",
     "emoji-regex": "11.0.0",
     "emojilib": "4.0.3",
